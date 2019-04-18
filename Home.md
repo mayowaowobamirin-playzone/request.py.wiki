@@ -5,7 +5,7 @@ from urllib.parse import urlencode
 
 
 urllib3.disable_warnings(InsecureRequestWarning)
-endpoint = "https://http-intake.logs.datadoghq.com/v1/input/abfc40f7c6ab5915002a41f00acb534e?ddtags=env:prod,,user:my-user"
+endpoint = ""
 
 
 def build_url(api, **kwargs):
